@@ -1,0 +1,204 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+}
+body {
+    background-color: #2f004f;
+    animation: dark-to-light-background 0.3s ease-in-out ;
+}
+
+header{
+    background-color: #4B0082;
+
+}
+h1{
+    text-align: center;
+    padding: 10px;
+}
+
+menu{
+    display: none;
+}
+
+ul{
+    list-style-type: none;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    background-color: #4B0082;
+    border-radius: 10px;
+}
+
+#container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 45px;
+}
+a{
+    background-color: #9370DB;
+}
+a:hover{
+    background: #2f004f;
+}
+
+#icons{
+    display: block;
+}
+
+#container#icons > a > i{
+    display: inline-block;
+}
+
+#menu{
+    background-color: #9400D3;
+    color:black;
+    display: none;
+    text-align: left;
+    padding:10px;
+    cursor: pointer;
+}
+#menu:hover{
+    background-color: #4B0082;
+    color: #fff;
+}
+
+#itensMenu{
+    display: none;
+}
+main{
+    background-color:#9370DB;
+    text-align: center;
+    width: 80%;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 20px;
+    padding: 15px;
+}
+.box{
+    background-color: #2f004f;
+    border: 2px solid #8A2BE2;
+    color:#E6D6FF;
+}
+p{
+    display: flex;
+    padding: 10px;
+}
+.dark a{
+    background-color: #2f004f;
+}
+.dark p{
+    color: #2f004f;
+}
+
+button{
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.dark{
+    background-color:#E6D6FF;
+}
+.dark main{
+    background-color: #2f004f;
+
+}
+
+.dark button{
+    color: #fff;
+}
+
+.dark header {
+    background-color: #b57edc;
+}
+.dark .box{
+    background-color: #E9D5FF;
+    border-color: 2px solid #9A4DFF;
+}
+#macaco1,
+#macaco2,
+#macaco3,
+#macaco4,
+#macaco5 {
+    width: 100%;
+    max-width: 600px;  
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border-radius: 15px;
+}
+
+
+
+    #macaco1{display: block;}
+    #macaco2{display: none;}
+    #macaco3{display: none;}
+    #macaco4{display: none;}
+    #macaco5{display: none;}
+
+
+@media only screen and (min-width: 768px){
+    #icons{
+        display: none;
+
+    }
+    #itensMenu{
+        display: block;
+    }
+    ul > li {
+        display: inline-block;
+    }
+}
+    
+    #macaco1{display: none;}
+    #macaco2{display: block;}
+    #macaco3{display: none;}
+    #macaco4{display: none;}
+    #macaco5{display: none;}
+
+@media screen and (min-width: 768px) and (max-width: 992px){
+   
+    #macaco1{display: none;}
+    #macaco2{display: none;}
+    #macaco3{display: block;}
+    #macaco4{display: none;}
+    #macaco5{display: none;}
+}
+
+@media screen and (min-width: 992px) and (max-width: 1200px){
+   
+    #macaco1{display: none;}
+    #macaco2{display: none;}
+    #macaco3{display: none;}
+    #macaco4{display: block;}
+    #macaco5{display: none;}
+}
+
+@media screen and (min-width: 1200px){
+   
+
+    #macaco1{display: none;}
+    #macaco2{display: none;}
+    #macaco3{display: none;}
+    #macaco4{display: none;}
+    #macaco5{display: block;}
+
+}
+
+/* @keyframes dark-to-light-background{
+    0%{
+        background-color: #2f004f;
+    }
+    100% {
+        background-color: #b57edc;
+    }
+} */
